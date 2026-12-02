@@ -1,0 +1,33 @@
+name: gren_mini_katalog
+description: "Gren — analog film kataloğu. Software Persona Mobil Uygulama Geliştirme eğitimi Mini Katalog projesi."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+# Yönerge gereği yalnızca Flutter SDK (material.dart) kullanılır; ek paket yoktur.
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/data/products.json
+    - assets/images/
+
+  fonts:
+    - family: PlexMono
+      fonts:
+        - asset: assets/fonts/IBMPlexMono-Regular.ttf
+        - asset: assets/fonts/IBMPlexMono-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/IBMPlexMono-SemiBold.ttf
+          weight: 600

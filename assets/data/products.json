@@ -1,0 +1,282 @@
+{
+  "status": "success",
+  "meta": {
+    "brand": "Gren",
+    "weeklyPickId": 3,
+    "count": 15,
+    "currency": "TRY",
+    "note": "Eğitim amaçlı kurgusal katalog verisi. Görseller yapay zekâ ile üretildi."
+  },
+  "data": [
+    {
+      "id": 1,
+      "name": "Gren Pan 400",
+      "tagline": "Her ışıkta güvenilir siyah-beyaz.",
+      "description": "Gren Pan 400, sokak fotoğrafından gece konserine kadar her koşulda tutarlı sonuç veren çok yönlü bir siyah-beyaz filmdir. Geniş pozlama toleransı sayesinde bir iki durak hatalı pozlamayı rahatça affeder; belirgin ama dengeli greni karelere karakter katar. Evde banyo yapmaya yeni başlayanlar için de ilk tercihtir.",
+      "price": 489.9,
+      "currency": "TRY",
+      "image": "assets/images/film-pan-400.jpg",
+      "category": "film",
+      "featured": true,
+      "specs": {
+        "ISO": "400",
+        "Format": "35 mm",
+        "Poz": "36",
+        "Tür": "Siyah-beyaz",
+        "Gren": "Orta",
+        "Banyo": "D-76 · 7:30"
+      }
+    },
+    {
+      "id": 2,
+      "name": "Gren Color 200",
+      "tagline": "Gün ışığında sıcak, doğal tonlar.",
+      "description": "Gren Color 200, güneşli günlerde yumuşak ve sıcak renkler üretir. Ten tonlarını doğal verir, gökyüzünü abartmadan doygunlaştırır. Standart C-41 sürecinde her laboratuvarda banyo edilebilir.",
+      "price": 549.9,
+      "currency": "TRY",
+      "image": "assets/images/film-color-200.jpg",
+      "category": "film",
+      "featured": false,
+      "specs": {
+        "ISO": "200",
+        "Format": "35 mm",
+        "Poz": "36",
+        "Tür": "Renkli · C-41",
+        "Gren": "İnce",
+        "Banyo": "C-41 · 3:15"
+      }
+    },
+    {
+      "id": 3,
+      "name": "Gren Gece 800",
+      "tagline": "Düşük ışıkta renk, belirgin gren.",
+      "description": "Şehir ışıkları, kapalı mekânlar ve alacakaranlık için tasarlanmış hızlı renkli film. Neon ışıklarında sinematik bir hava, karanlık alanlarda belirgin ve sıcak bir gren verir. Bir durak itme (push) banyosuna iyi yanıt verir.",
+      "price": 699.9,
+      "currency": "TRY",
+      "image": "assets/images/film-gece-800.jpg",
+      "category": "film",
+      "featured": true,
+      "specs": {
+        "ISO": "800",
+        "Format": "35 mm",
+        "Poz": "36",
+        "Tür": "Renkli · C-41",
+        "Gren": "Belirgin",
+        "Banyo": "C-41 · 3:15"
+      }
+    },
+    {
+      "id": 4,
+      "name": "Gren Pan 100 · 120",
+      "tagline": "Orta formatta ince gren, yüksek detay.",
+      "description": "Orta format kameralar için 120 rulo siyah-beyaz film. Düşük hassasiyeti sayesinde çok ince gren ve yüksek keskinlik sunar; manzara ve portrede büyük baskılara uygundur. 6×6 kamerada 12 kare çeker.",
+      "price": 429.9,
+      "currency": "TRY",
+      "image": "assets/images/film-pan-100-120.jpg",
+      "category": "film",
+      "featured": false,
+      "specs": {
+        "ISO": "100",
+        "Format": "120 rulo",
+        "Poz": "12 (6×6)",
+        "Tür": "Siyah-beyaz",
+        "Gren": "Çok ince",
+        "Banyo": "D-76 · 9:00"
+      }
+    },
+    {
+      "id": 5,
+      "name": "Gren Optik 50/1.8",
+      "tagline": "Gözün gördüğüne en yakın açı.",
+      "description": "Klasik 50 mm normal objektif. f/1.8 geniş diyaframıyla düşük ışıkta rahat çeker, yakın plandaki konuyu arka plandan yumuşakça ayırır. Metal gövdesi ve akıcı odak halkasıyla uzun yıllar kullanılmak için yapılmıştır.",
+      "price": 3250.0,
+      "currency": "TRY",
+      "image": "assets/images/lens-50-18.jpg",
+      "category": "lens",
+      "featured": false,
+      "specs": {
+        "Odak": "50 mm",
+        "Diyafram": "f/1.8 – f/16",
+        "Bağlantı": "M42",
+        "En yakın odak": "0,45 m",
+        "Ağırlık": "210 g"
+      }
+    },
+    {
+      "id": 6,
+      "name": "Gren Optik 28/2.8",
+      "tagline": "Sokak için ince, geniş açı.",
+      "description": "Kısa ve hafif gövdeli 28 mm geniş açı objektif. Kalabalık sokaklarda, dar mekânlarda ve mimaride sahneyi bütünüyle kadraja sığdırır. Ön odaklama (zone focus) için derinlik ölçeği gövdeye işlenmiştir.",
+      "price": 2890.0,
+      "currency": "TRY",
+      "image": "assets/images/lens-28-28.jpg",
+      "category": "lens",
+      "featured": false,
+      "specs": {
+        "Odak": "28 mm",
+        "Diyafram": "f/2.8 – f/22",
+        "Bağlantı": "M42",
+        "En yakın odak": "0,30 m",
+        "Ağırlık": "160 g"
+      }
+    },
+    {
+      "id": 7,
+      "name": "Gren Optik 85/2",
+      "tagline": "Portrede yumuşak arka plan.",
+      "description": "Portre için ideal 85 mm orta tele objektif. Yüz oranlarını doğal tutar, f/2'de arka planı kremsi bir bulanıklığa dönüştürür. Dahili metal güneşliği parlamaları önler.",
+      "price": 4750.0,
+      "currency": "TRY",
+      "image": "assets/images/lens-85-2.jpg",
+      "category": "lens",
+      "featured": true,
+      "specs": {
+        "Odak": "85 mm",
+        "Diyafram": "f/2 – f/16",
+        "Bağlantı": "M42",
+        "En yakın odak": "0,85 m",
+        "Ağırlık": "390 g"
+      }
+    },
+    {
+      "id": 8,
+      "name": "Gren Optik 135/3.5",
+      "tagline": "Uzaktaki sahneyi yakına getirir.",
+      "description": "Uzun ve ince gövdeli 135 mm tele objektif. Manzarada katmanları sıkıştırır, uzaktan doğal portreler çekmeyi sağlar. Uzatılabilir güneşliği gövdeyle bütünleşiktir.",
+      "price": 2150.0,
+      "currency": "TRY",
+      "image": "assets/images/lens-135-35.jpg",
+      "category": "lens",
+      "featured": false,
+      "specs": {
+        "Odak": "135 mm",
+        "Diyafram": "f/3.5 – f/22",
+        "Bağlantı": "M42",
+        "En yakın odak": "1,5 m",
+        "Ağırlık": "430 g"
+      }
+    },
+    {
+      "id": 9,
+      "name": "Gren R1",
+      "tagline": "Pil gerektirmeyen mekanik SLR.",
+      "description": "Tamamen mekanik 35 mm tek lensli refleks fotoğraf makinesi. Enstantane pil olmadan çalışır; pozometre için yalnızca küçük bir düğme pil kullanır. M42 bağlantısı sayesinde tüm Gren Optik objektifleriyle uyumludur. Kutudan 50/1.8 objektifle çıkar.",
+      "price": 8900.0,
+      "currency": "TRY",
+      "image": "assets/images/kamera-r1.jpg",
+      "category": "kamera",
+      "featured": true,
+      "specs": {
+        "Format": "35 mm",
+        "Enstantane": "1 – 1/1000 sn",
+        "Bağlantı": "M42",
+        "Pozometre": "TTL",
+        "Pil": "Yalnızca pozometre"
+      }
+    },
+    {
+      "id": 10,
+      "name": "Gren TLR 66",
+      "tagline": "Bel hizasından kare kare orta format.",
+      "description": "Çift lensli refleks orta format makine. Üstteki vizörden bel hizasında kadraj yapılır, alttaki objektif çeker. 120 filme 6×6 kare kareler çeker; sessiz yaprak enstantanesiyle titreşimsiz çekim sağlar.",
+      "price": 12500.0,
+      "currency": "TRY",
+      "image": "assets/images/kamera-tlr-66.jpg",
+      "category": "kamera",
+      "featured": false,
+      "specs": {
+        "Format": "120 · 6×6",
+        "Enstantane": "1 – 1/500 sn",
+        "Objektif": "80 mm f/3.5",
+        "Vizör": "Bel seviyesi",
+        "Pil": "Gerekmez"
+      }
+    },
+    {
+      "id": 11,
+      "name": "Gren Cep",
+      "tagline": "Cebe sığan otomatik kompakt.",
+      "description": "Her şeyi kendisi ayarlayan küçük 35 mm kompakt makine. Otomatik pozlama, otomatik film sarma ve dahili flaşla yalnızca deklanşöre basmak yeter. Günlük hayatı, gezileri ve partileri kaydetmek için.",
+      "price": 3990.0,
+      "currency": "TRY",
+      "image": "assets/images/kamera-cep.jpg",
+      "category": "kamera",
+      "featured": false,
+      "specs": {
+        "Format": "35 mm",
+        "Objektif": "35 mm f/3.5",
+        "Pozlama": "Otomatik",
+        "Flaş": "Dahili",
+        "Pil": "2 × AA"
+      }
+    },
+    {
+      "id": 12,
+      "name": "Gren Yarım Kare",
+      "tagline": "Bir rulodan iki kat kare.",
+      "description": "Yarım kare (half-frame) 35 mm makine: her kare normalin yarısı kadar yer kaplar, böylece 36 pozluk bir ruloda 72 kare çekilir. Dikey kadraj doğal duruştur; yan yana iki kare küçük bir hikâye anlatır.",
+      "price": 4600.0,
+      "currency": "TRY",
+      "image": "assets/images/kamera-yarim-kare.jpg",
+      "category": "kamera",
+      "featured": false,
+      "specs": {
+        "Format": "35 mm · yarım kare",
+        "Kare": "72 / rulo",
+        "Objektif": "30 mm f/3.5",
+        "Pozlama": "Yarı otomatik",
+        "Pil": "Gerekmez"
+      }
+    },
+    {
+      "id": 13,
+      "name": "Gren Banyo Seti",
+      "tagline": "Evde siyah-beyaz banyoya başlangıç.",
+      "description": "İlk film banyosu için gereken her şey: ışık geçirmez banyo tankı, film makarası, cam termometre ve ölçü kabı. Banyo karanlık odada değil, makara tanka yerleştirildikten sonra aydınlık ortamda yapılır.",
+      "price": 1850.0,
+      "currency": "TRY",
+      "image": "assets/images/kimya-banyo-seti.jpg",
+      "category": "kimya",
+      "featured": true,
+      "specs": {
+        "İçerik": "Tank, makara, termometre, ölçü kabı",
+        "Kapasite": "2 × 35 mm / 1 × 120",
+        "Kullanım": "Aydınlık ortamda"
+      }
+    },
+    {
+      "id": 14,
+      "name": "Gren Geliştirici D",
+      "tagline": "Klasik toz geliştirici, 1 litre.",
+      "description": "Siyah-beyaz filmler için ince gren ve dengeli kontrast veren klasik toz geliştirici. 1 litre stok çözelti hazırlar; 1+1 seyreltmeyle tek kullanımlık banyo yapılabilir.",
+      "price": 389.9,
+      "currency": "TRY",
+      "image": "assets/images/kimya-gelistirici.jpg",
+      "category": "kimya",
+      "featured": false,
+      "specs": {
+        "Hacim": "1 L stok",
+        "Seyreltme": "Stok veya 1+1",
+        "Sıcaklık": "20 °C",
+        "Raf ömrü": "6 ay (stok)"
+      }
+    },
+    {
+      "id": 15,
+      "name": "Gren Sabitleyici",
+      "tagline": "Hızlı sabitleyici, 1 litre.",
+      "description": "Geliştirilen görüntüyü kalıcı hâle getiren hızlı sabitleyici. 1+4 seyreltmeyle film için 3–5 dakikada sabitleme yapar; tekrar kullanılabilir.",
+      "price": 279.9,
+      "currency": "TRY",
+      "image": "assets/images/kimya-sabitleyici.jpg",
+      "category": "kimya",
+      "featured": false,
+      "specs": {
+        "Hacim": "1 L konsantre",
+        "Seyreltme": "1+4",
+        "Süre": "3–5 dk",
+        "Kullanım": "Tekrar kullanılabilir"
+      }
+    }
+  ]
+}
